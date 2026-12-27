@@ -1,11 +1,42 @@
-# Zippto Night Owl dataset (v1.1)
+# Zippto Night Owl – Day vs Night Business Analysis
 
-India AI Open, Round 2, Data Analyst (Build).
+## Project Overview
+This project analyzes Zippto's food delivery operations to compare daytime and nighttime business performance.
 
-- `orders.csv`: about 340,000 raw order rows over 16 weeks (from 3 August 2026), with promo codes, delivery fees, promised and delivered minutes, refunds (negative rows, status REFUNDED) and real-world mess: duplicates, city spellings, UTC and IST timestamps mixed (`source_system`), test orders.
-- `customers.csv`, `stores.csv`, `riders.csv`: dimensions.
-- `experiment_assignment.csv`: each customer's group (`free_delivery` or `control`) for the night free-delivery experiment.
-- `cost_sheet.json`, `cost_rider_by_hour.csv`: margin, packaging, night store and rider costs.
-- `questions.md`: the 12 business questions and the definitions to use.
+The analysis focuses on order trends, average order value, delivery performance, revenue contribution, customer retention, refunds, and a free-delivery experiment.
 
-v1.1 adds `questions.md` and this README. The data files are unchanged from v1.
+## Tools Used
+- Python (Pandas, NumPy)
+- Google Colab
+- Microsoft Excel
+- Tableau
+
+## Key Business Findings
+
+1. **Night Order Share:** 16.89% of total orders since launch.
+2. **Average Order Value:** Day – ₹575.30; Night – ₹475.08.
+3. **On-Time Delivery:** Day – 66.58%; Night – 80.31%.
+4. **Corrected Contribution:** Day – ₹13,699,481.55; Night – -₹751,693.05.
+5. **Night Repeat Customer Rate:** 85.72%.
+6. **Refund Rate:** Day – 1.81%; Night – 2.72%.
+7. **Experiment Analysis:** Free delivery group recorded 14.85% higher observed night orders per assigned user than the control group.
+
+## Project Files
+- `Zippto_Night_Owl_Analysis.ipynb` – Python analysis notebook.
+- `Zippto_Night_Owl_Final_Results-3.xlsx` – Analysis results.
+- `Zippto_Night_Owl_Final.twb` – Tableau workbook.
+- `Zippto_Night_Owl_Dashboard.png` – Dashboard screenshot.
+- `Zippto_Night_Owl_Final_Project_Report.docx` – Project report.
+
+## Business Insights
+- Night orders have a lower average order value than daytime orders.
+- Nighttime on-time delivery performance is higher in the analyzed data.
+- Night operations currently show negative corrected contribution.
+- Night repeat customer rate is relatively high.
+- Refund rate is higher during nighttime.
+
+## Conclusion
+The analysis highlights opportunities to improve nighttime profitability, manage operating costs, reduce refunds, and strengthen delivery operations.
+
+## Note
+The experiment result represents observed performance and does not establish statistical significance or causal impact.
