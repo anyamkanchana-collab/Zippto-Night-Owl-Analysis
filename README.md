@@ -40,3 +40,7 @@ The analysis highlights opportunities to improve nighttime profitability, manage
 
 ## Note
 The experiment result represents observed performance and does not establish statistical significance or causal impact.
+
+## Dashboard Preview
+
+![Zippto Night Owl Dashboard](Zippto_Night_Owl_Dashboard.png)
